@@ -1,0 +1,2 @@
+# Excel-revenue-dashboard
+An interactive Excel dashboard that tracks revenue across products, regions and time periods. It brings raw transaction data into a single view so trends and top revenue sources are easy to spot.
